@@ -138,8 +138,8 @@ This application is a portfolio demonstration project. Authentication and author
 
 Aspiring Full Stack Developer
 
-- GitHub: [GitHub Profile]([YOUR_GITHUB_URL](https://github.com/MADHANNVP))
-- LinkedIn: [LinkedIn Profile]([YOUR_LINKEDIN_URL](https://www.linkedin.com/in/madhan2006/))
+- GitHub: [GitHub Profile](https://github.com/MADHANNVP)
+- LinkedIn: [LinkedIn Profile](https://www.linkedin.com/in/madhan2006/)
 
 ---
 
